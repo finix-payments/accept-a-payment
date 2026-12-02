@@ -1,3 +1,5 @@
+// TODO: hosted checkout flow disabled for now (Finix checkout_forms 403) - re-enable later
+/*
 import { NextRequest, NextResponse } from 'next/server';
 
 
@@ -33,7 +35,7 @@ export async function POST(request: NextRequest) {
 
     // Construct the checkout request
     const checkoutRequest = {
-      merchant_id: 'MUmfEGv5bMpSJ9k5TFRUjkmm',
+      merchant_id: 'MUwAcgNXq5nqxnaC9h4xZxuB',
       payment_frequency: 'ONE_TIME',
       is_multiple_use: false,
       allowed_payment_methods: ['PAYMENT_CARD'],
@@ -88,7 +90,7 @@ export async function POST(request: NextRequest) {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': `Basic ${Buffer.from('USfdccsr1Z5iVbXDyYt7hjZZ:313636f3-fac2-45a7-bff7-a334b93e7bda').toString('base64')}` // use your API key and secret
+        'Authorization': `Basic ${Buffer.from('US6RE3TRcse4wjkgDCkaLckN:c019209f-46fa-49a8-9e3f-11e5a5a2059b').toString('base64')}` // use your API key and secret
       },
       body: JSON.stringify(checkoutRequest)
     });
@@ -107,3 +109,6 @@ export async function POST(request: NextRequest) {
     );
   }
 } 
+*/
+
+export {};

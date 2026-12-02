@@ -1,3 +1,11 @@
+// TODO: hosted checkout flow disabled for now (Finix checkout_forms 403) - re-enable later
+import { notFound } from 'next/navigation';
+
+export default function HostedCheckoutPage() {
+  notFound();
+}
+
+/*
 'use client';
 
 import { useEffect, useState } from 'react';
@@ -86,3 +94,4 @@ export default function CheckoutPage() {
     </div>
   );
 } 
+*/

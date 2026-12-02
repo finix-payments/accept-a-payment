@@ -21,7 +21,7 @@ export async function POST(request: NextRequest) {
     const headers = {
       'Content-Type': 'application/json',
       'Finix-Version': '2022-02-01',
-      'Authorization': `Basic ${Buffer.from('USfdccsr1Z5iVbXDyYt7hjZZ:313636f3-fac2-45a7-bff7-a334b93e7bda').toString('base64')}` // use your API key and secret
+      'Authorization': `Basic ${Buffer.from('US6RE3TRcse4wjkgDCkaLckN:c019209f-46fa-49a8-9e3f-11e5a5a2059b').toString('base64')}` // use your API key and secret
     };
 
     // Create Identity
