@@ -16,7 +16,7 @@ export async function POST(request: NextRequest) {
     // Set up headers for Finix API requests
     const headers = {
       'Content-Type': 'application/json',
-      'Authorization': `Basic ${Buffer.from('USfdccsr1Z5iVbXDyYt7hjZZ:313636f3-fac2-45a7-bff7-a334b93e7bda').toString('base64')}` // use your API key and secret
+      'Authorization': `Basic ${Buffer.from('US6RE3TRcse4wjkgDCkaLckN:c019209f-46fa-49a8-9e3f-11e5a5a2059b').toString('base64')}` // use your API key and secret
     }
 
     // Create Identity request to Finix API for the Buyer
@@ -70,7 +70,7 @@ export async function POST(request: NextRequest) {
       body: JSON.stringify({
         amount: Math.round(parseFloat(amount)),
         currency,
-        merchant: 'MUmfEGv5bMpSJ9k5TFRUjkmm', // use your merchant ID
+        merchant: 'MUwAcgNXq5nqxnaC9h4xZxuB', // use your merchant ID
         source: paymentInstrument.id,
       }),
     });

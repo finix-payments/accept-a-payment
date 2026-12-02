@@ -30,7 +30,7 @@ export default function PaymentForm({ onSuccess, shippingAddress }: PaymentFormP
         },
       };
 
-      finixForm.current = Finix.PaymentForm("payment-form", "sandbox", "APc9vhYcPsRuTSpKD9KpMtPe", options);
+      finixForm.current = Finix.PaymentForm("payment-form", "sandbox", "APt9MknRZxiDMkeReFPMdr7R", options);
     }
   }, []);
 

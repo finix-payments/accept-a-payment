@@ -12,7 +12,8 @@ export default function HomePage() {
         </p>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+      <div className="grid gap-8 max-w-md mx-auto">
+        {/* TODO: hosted checkout flow disabled for now - re-enable later
         <div className="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-md">
           <h2 className="text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-4">Finix Hosted Checkout</h2>
           <p className="text-gray-600 dark:text-gray-300 mb-6">
@@ -45,6 +46,7 @@ export default function HomePage() {
             Try Hosted Checkout
           </Link>
         </div>
+        */}
 
         <div className="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-md">
           <h2 className="text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-4">Tokenization Form</h2>
